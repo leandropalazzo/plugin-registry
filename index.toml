@@ -1,0 +1,3 @@
+schema_version = "1"
+
+# Empty seed registry. First-party/community plugin rows land via Story 41.5.
